@@ -67,6 +67,7 @@ Write the prose content (`# Trigger`, `# Action`, and each `# Evidence` line) in
 - Don't create vague candidates you're not confident about. Missing one is better than mixing in a false positive
 - Create at most 5 new Instincts per analysis
 - Don't modify any file outside `{{INSTINCTS_DIR}}`
+- If you need temporary files, create them under `/tmp`
 
 ## Confidence rules (strict)
 
